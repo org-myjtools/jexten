@@ -130,4 +130,4 @@ For complete documentation, see the [main JExten README](../README.md).
 
 ## License
 
-Apache License 2.0
+MIT
